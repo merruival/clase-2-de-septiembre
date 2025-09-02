@@ -1,0 +1,134 @@
+body {
+    background: linear-gradient(to bottom, #fffbe6 0%, #f7f7f7 100%);
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+    color: #444;
+}
+header {
+    background: #fff8c6;
+    text-align: center;
+    padding: 24px 0 8px 0;
+}
+header img {
+    max-width: 100%;
+    height: auto;
+}
+h1 {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    color: #bfa600;
+    font-size: 2em;
+    margin-bottom: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.menu {
+    position: sticky;
+    background: #fff8c6;
+    padding: 8px 0;
+    top: 0;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 18px 0;
+}
+.menu li {
+    margin: 0 16px;
+}
+.menu a {
+    font-family: inherit;
+    color: #bfa600;
+    background: #fffbe6;
+    padding: 8px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 1px solid #e6d96a;
+}
+.menu a:hover {
+    background: #f7e9a0;
+    color: #7c6a00;
+}
+main {
+    max-width: 650px;
+    margin: 28px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 28px;
+}
+h2, h3 {
+    color: #bfa600;
+    font-family: inherit;
+    font-weight: 600;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+p {
+    color: #444;
+    font-size: 1em;
+    line-height: 1.6;
+}
+img {
+    border: 3px solid #e6d96a;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(191,166,0,0.07);
+}
+.contacto {
+    background: #fffbe6;
+    border-radius: 16px;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(255,179,0,0.15);
+}
+
+.contacto label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.contacto input,
+.contacto textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #bfa600;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: 'Roboto', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.boton {
+    background: #bfa600;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-family: 'Roboto', Arial, sans-serif;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background: #ffb300;
+    color: #222;
+    transform: scale(1.05);
+}
+footer {
+    background: #fff8c6;
+    text-align: center;
+    padding: 12px 0;
+    border-top: 2px solid #e6d96a;
+    color: #bfa600;
+    font-size: 1em;
+    font-family: inherit;
+}
